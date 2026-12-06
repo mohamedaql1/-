@@ -1,0 +1,6 @@
+{
+  "name": "مكتب آل عقل للعقارات",
+  "description": "نظام إدارة مكتب آل عقل للتسويق والاستثمار العقاري - إدارة العملاء والملاك والوحدات والديلز والمهام والمطابقة بالذكاء الاصطناعي",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

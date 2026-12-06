@@ -1,0 +1,32 @@
+@import "tailwindcss";
+
+/*
+ * ألوان وهوية مكتب آل عقل للعقارات — مكان واحد لتغيير ألوان النظام بالكامل
+ */
+:root {
+  --brand-primary: #0F2942;
+  --brand-primary-hover: #163A5C;
+  --brand-accent: #C6922C;
+  --brand-accent-soft: #FBF5E6;
+  --surface-canvas: #F8FAFC;
+  --surface-card: #FFFFFF;
+  --border-hairline: #E2E8F0;
+}
+
+@layer base {
+  html {
+    font-family: "IBM Plex Sans Arabic", "Cairo", system-ui, sans-serif;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: "Cairo", "IBM Plex Sans Arabic", system-ui, sans-serif;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+.pb-safe {
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
